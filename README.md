@@ -20,7 +20,7 @@ Graph algorithms and dynamic-programming solutions in plain Python, including ei
 
 ## LeetCode problems
 
-Each folder has the solution, a short README and screenshots of the accepted result.
+Each folder has the solution, a short README and screenshots of the result.
 
 | Folder | Problem | Topic |
 |---|---|---|
